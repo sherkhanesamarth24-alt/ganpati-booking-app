@@ -1,0 +1,6 @@
+{
+  "name": "Ganpati Stall Booking Manager",
+  "description": "Mobile-first stall management and booking system for Ganesh Chaturthi idol stalls with WhatsApp receipts, payment tracking, and reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
